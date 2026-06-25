@@ -1,0 +1,6 @@
+{
+  "name": "PrePG.AI",
+  "description": "An AI-powered preparation companion for NEET PG that adapts to your existing study workflow, offering personalized profiles, mission plans, and readiness tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
